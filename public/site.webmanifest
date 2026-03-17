@@ -1,0 +1,19 @@
+{
+	"name": "Luong Phung (Niko) - AI & Fullstack Engineer",
+	"short_name": "Niko",
+	"icons": [
+		{
+			"src": "/me/android-chrome-192x192.png",
+			"sizes": "192x192",
+			"type": "image/png"
+		},
+		{
+			"src": "/me/android-chrome-512x512.png",
+			"sizes": "512x512",
+			"type": "image/png"
+		}
+	],
+	"theme_color": "#0D1117",
+	"background_color": "#0D1117",
+	"display": "standalone"
+}

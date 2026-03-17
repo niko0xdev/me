@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" shape-rendering="crispEdges">
+  <!-- Background -->
+  <rect width="32" height="32" fill="#0D1117"/>
+  <!-- Pixel border -->
+  <rect x="0" y="0" width="32" height="2" fill="#30363D"/>
+  <rect x="0" y="30" width="32" height="2" fill="#30363D"/>
+  <rect x="0" y="0" width="2" height="32" fill="#30363D"/>
+  <rect x="30" y="0" width="2" height="32" fill="#30363D"/>
+
+  <!-- < bracket (teal) -->
+  <rect x="3" y="10" width="2" height="2" fill="#5EEAD4"/>
+  <rect x="3" y="14" width="2" height="2" fill="#5EEAD4"/>
+  <rect x="5" y="12" width="2" height="2" fill="#5EEAD4"/>
+
+  <!-- N letter (orange, pixel art) - bold and centered -->
+  <!-- Left vertical -->
+  <rect x="9" y="8" width="2" height="16" fill="#D4875A"/>
+  <!-- Right vertical -->
+  <rect x="21" y="8" width="2" height="16" fill="#D4875A"/>
+  <!-- Diagonal -->
+  <rect x="11" y="10" width="2" height="2" fill="#D4875A"/>
+  <rect x="13" y="12" width="2" height="2" fill="#D4875A"/>
+  <rect x="15" y="14" width="2" height="2" fill="#D4875A"/>
+  <rect x="17" y="16" width="2" height="2" fill="#D4875A"/>
+  <rect x="19" y="18" width="2" height="2" fill="#D4875A"/>
+
+  <!-- > bracket (teal) -->
+  <rect x="25" y="18" width="2" height="2" fill="#5EEAD4"/>
+  <rect x="25" y="22" width="2" height="2" fill="#5EEAD4"/>
+  <rect x="27" y="20" width="2" height="2" fill="#5EEAD4"/>
+</svg>
