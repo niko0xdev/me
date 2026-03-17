@@ -1,4 +1,4 @@
-import { Github, Linkedin, Mail, MapPin } from "lucide-react";
+import { Github, Linkedin, Mail, MapPin, PenLine } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { Separator } from "@/components/ui/separator";
 import { RESUME } from "@/data/resume";
@@ -41,6 +41,17 @@ export function Footer() {
 						>
 							<Github className="size-4" />
 							GitHub
+						</a>
+					</Button>
+					<Button variant="outline" size="sm" asChild>
+						<a
+							href="https://blog.0xniko.dev"
+							target="_blank"
+							rel="noopener noreferrer"
+							className="pixel-border font-mono text-xs"
+						>
+							<PenLine className="size-4" />
+							Blog
 						</a>
 					</Button>
 				</div>

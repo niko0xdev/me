@@ -3,12 +3,17 @@
 import { useState } from "react";
 import { Button } from "@/components/ui/button";
 
-const NAV_ITEMS = [
+const NAV_ITEMS: {
+	label: string;
+	href: string;
+	external?: boolean;
+}[] = [
 	{ label: "About", href: "#about" },
 	{ label: "Skills", href: "#skills" },
 	{ label: "XP", href: "#experience" },
 	{ label: "Edu", href: "#education" },
 	{ label: "Contact", href: "#contact" },
+	{ label: "Blog", href: "https://blog.0xniko.dev", external: true },
 ];
 
 export function Header() {
@@ -31,6 +36,9 @@ export function Header() {
 							<a
 								href={item.href}
 								className="font-pixel text-[8px] text-muted-foreground hover:text-pixel-teal"
+								{...(item.external
+									? { target: "_blank", rel: "noopener noreferrer" }
+									: {})}
 							>
 								{item.label}
 							</a>
@@ -57,6 +65,9 @@ export function Header() {
 							href={item.href}
 							className="block font-pixel text-[8px] text-muted-foreground hover:text-pixel-teal py-2"
 							onClick={() => setMenuOpen(false)}
+							{...(item.external
+								? { target: "_blank", rel: "noopener noreferrer" }
+								: {})}
 						>
 							{`> ${item.label}`}
 						</a>
