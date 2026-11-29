@@ -51,7 +51,7 @@
 
 	/* Fonts */
 	--font-pixel: "Press Start 2P", monospace;
-	--font-mono: "JetBrains Mono", ui-monospace, monospace;
+	--font-mono: "JetBrains Mono Variable", ui-monospace, monospace;
 }
 
 :root {
