@@ -2,6 +2,7 @@ import { Github, Linkedin, Mail, MapPin, PenLine } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { Separator } from "@/components/ui/separator";
 import { RESUME } from "@/data/resume";
+import { BLOG_URL } from "@/data/site";
 
 export function Footer() {
 	return (
@@ -45,7 +46,7 @@ export function Footer() {
 					</Button>
 					<Button variant="outline" size="sm" asChild>
 						<a
-							href="https://blog.0xniko.dev"
+							href={BLOG_URL}
 							target="_blank"
 							rel="noopener noreferrer"
 							className="pixel-border font-mono text-xs"

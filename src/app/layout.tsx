@@ -1,24 +1,17 @@
 import type { Metadata } from "next";
-import { JetBrains_Mono, Press_Start_2P } from "next/font/google";
+import { SITE_URL } from "@/data/site";
+import "@fontsource/press-start-2p/latin-400.css";
+import "@fontsource-variable/jetbrains-mono/wght.css";
 import "./globals.css";
 
-const pixelFont = Press_Start_2P({
-	weight: "400",
-	subsets: ["latin"],
-	variable: "--font-pixel",
-	display: "swap",
-});
-
-const monoFont = JetBrains_Mono({
-	subsets: ["latin"],
-	variable: "--font-mono",
-	display: "swap",
-});
+const title = "Luong Phung (Niko) | AI and Full-Stack Engineer";
+const description =
+	"Portfolio of Luong Phung (Niko), an AI engineer and technical lead working on applied AI, distributed systems, and full-stack engineering.";
 
 export const metadata: Metadata = {
-	title: "Luong Phung (Niko) — AI & Fullstack Engineer",
-	description:
-		"Portfolio of Luong Phung (Niko) — AI Engineer & Technical Lead with 11+ years of experience in AI/ML, distributed systems, and full-stack engineering.",
+	metadataBase: new URL(SITE_URL),
+	title,
+	description,
 	icons: {
 		icon: [
 			{ url: "/favicon.svg", type: "image/svg+xml" },
@@ -29,9 +22,23 @@ export const metadata: Metadata = {
 	},
 	manifest: "/site.webmanifest",
 	openGraph: {
-		title: "Luong Phung (Niko) — AI & Fullstack Engineer",
-		description:
-			"11+ years experience in AI/ML, Fullstack, and Cloud Architecture",
+		type: "profile",
+		title,
+		description,
+		images: [
+			{
+				url: "/android-chrome-512x512.png",
+				width: 512,
+				height: 512,
+				alt: "Niko's pixel-art logo",
+			},
+		],
+	},
+	twitter: {
+		card: "summary",
+		title,
+		description,
+		images: ["/android-chrome-512x512.png"],
 	},
 };
 
@@ -41,7 +48,7 @@ export default function RootLayout({
 	children: React.ReactNode;
 }) {
 	return (
-		<html lang="en" className={`${pixelFont.variable} ${monoFont.variable}`}>
+		<html lang="en">
 			<body className="font-mono antialiased">{children}</body>
 		</html>
 	);
