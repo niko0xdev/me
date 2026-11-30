@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import { SITE_URL } from "@/data/site";
-import "@fontsource/press-start-2p/latin-400.css";
-import "@fontsource-variable/jetbrains-mono/wght.css";
+import { themeBootstrap } from "@/styles/theme-bootstrap";
+import "@fontsource-variable/geist/wght.css";
 import "./globals.css";
 
 const title = "Luong Phung (Niko) | AI and Full-Stack Engineer";
@@ -23,22 +23,23 @@ export const metadata: Metadata = {
 	manifest: "/site.webmanifest",
 	openGraph: {
 		type: "profile",
+		url: SITE_URL,
 		title,
 		description,
 		images: [
 			{
-				url: "/android-chrome-512x512.png",
-				width: 512,
-				height: 512,
-				alt: "Niko's pixel-art logo",
+				url: "/social.png",
+				width: 1200,
+				height: 630,
+				alt: "Luong Phung, AI and full-stack engineer",
 			},
 		],
 	},
 	twitter: {
-		card: "summary",
+		card: "summary_large_image",
 		title,
 		description,
-		images: ["/android-chrome-512x512.png"],
+		images: ["/social.png"],
 	},
 };
 
@@ -48,8 +49,12 @@ export default function RootLayout({
 	children: React.ReactNode;
 }) {
 	return (
-		<html lang="en">
-			<body className="font-mono antialiased">{children}</body>
+		<html lang="en" suppressHydrationWarning>
+			<head>
+				{/* biome-ignore lint/security/noDangerouslySetInnerHtml: This is a static, first-party script. */}
+				<script dangerouslySetInnerHTML={{ __html: themeBootstrap }} />
+			</head>
+			<body>{children}</body>
 		</html>
 	);
 }
